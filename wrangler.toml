@@ -1,6 +1,6 @@
 # Portal estático gerado por gerar-estatico.mjs e servido como Workers static assets.
 # Na tela de configuração do "Deploy to Cloudflare", altere apenas PORTAL_SLUG.
-name = "portal-estatico"
+name = "www"
 main = "worker.js"
 compatibility_date = "2026-12-30"
 
