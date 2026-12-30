@@ -1,6 +1,6 @@
 # Portal estático na Cloudflare
 
-[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/josiely-barbosa-santos/portal/tree/main/template-estatico)
+[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/natanael-art/teste2)
 
 Publica o portal estático de um slug usando **Workers static assets**.
 
