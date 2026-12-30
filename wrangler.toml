@@ -1,0 +1,22 @@
+# Portal estático gerado por gerar-estatico.mjs e servido como Workers static assets.
+# Na tela de configuração do "Deploy to Cloudflare", altere apenas PORTAL_SLUG.
+name = "portal-estatico"
+main = "worker.js"
+compatibility_date = "2026-12-30"
+
+[assets]
+directory = "./static"
+binding = "ASSETS"
+
+[vars]
+PORTAL_SLUG = "taiobeiras-mg/saude/assistencia-farmaceutica"
+
+# Reconstrução periódica (a cada 6 horas, em UTC): altere a expressão cron se quiser.
+# Após o primeiro deploy, crie um Deploy Hook em
+# Settings > Builds > Deploy Hooks e defina o secret com:
+#   npx wrangler secret put CF_DEPLOY_HOOK_URL
+# Sem o secret, o cron executa sem efeito (o site continua funcionando).
+# Para usar GitHub Actions em vez deste cron, remova a seção [triggers] e
+# renomeie .github/workflows/rebuild.yml.example para rebuild.yml.
+[triggers]
+crons = ["0 */6 * * *"]
